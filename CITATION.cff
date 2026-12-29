@@ -13,8 +13,6 @@ preferred-citation:
   title: "Incremental Evolutionary Relational Multi-Test Decision Tree for Biomedical Data Classification"
   authors:
     - {family-names: Czajkowski, given-names: Marcin}
-    - {family-names: Jurczuk, given-names: Krzysztof}
-    - {family-names: Kretowski, given-names: Marek}
   year: 2026
   status: submitted
 keywords: [incremental learning, evolutionary algorithms, decision trees, relative expression analysis, experience replay, interpretable machine learning]

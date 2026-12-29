@@ -4,7 +4,7 @@ iERMT updates a small, readable decision tree when new patients or cohorts arriv
 
 This repository contains the software, the scripts of all experiments and the results of the single runs reported in
 
-> M. Czajkowski, K. Jurczuk, M. Kretowski. *Incremental Evolutionary Relational Multi-Test Decision Tree for Biomedical Data Classification.* Submitted, 2026.
+> M. Czajkowski. *Incremental Evolutionary Relational Multi-Test Decision Tree for Biomedical Data Classification.* Submitted, 2026.
 
 ## Installation
 
@@ -92,7 +92,7 @@ python benchmarks/cohorts_run.py --scenarios data/scenarios.csv --cohorts COHORT
 export NPY_DISABLE_CPU_FEATURES="AVX2,FMA3,AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL"
 ```
 
-Every script explains its options with `--help`. In the scripts `Frozen` is the frozen tree and `Refit` the cumulative refit; the partitions of random arrival are called `IID` and those of the drift scenario `PC1`. A complete sequence of updates takes about 40 s of processor time, the whole stream experiment about 200 processor hours. EMTTree+RX is an earlier program of the authors and is not part of this repository; only its results in the comparison are included.
+Every script explains its options with `--help`. In the scripts `Frozen` is the frozen tree and `Refit` the cumulative refit; the partitions of random arrival are called `IID` and those of the drift scenario `PC1`. A complete sequence of updates takes about 40 s of processor time, the whole stream experiment about 200 processor hours. EMTTree+RX is an earlier program of our group and is not part of this repository; only its results in the comparison are included.
 
 ## Licence
 
