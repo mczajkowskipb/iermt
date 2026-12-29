@@ -86,6 +86,12 @@ python benchmarks/streams.py --roster data/roster_full.csv --partitions PARTITIO
 python benchmarks/cohorts_run.py --scenarios data/scenarios.csv --cohorts COHORT_DIR --out OUT_DIR --workers 24
 ```
 
+**Exact reproduction.** When several feature pairs have the same score, the order in which NumPy returns them depends on the vector instructions of the processor, so the same seed can give a different tree on another machine. This acts like a change of the random seed. The runs of the article were computed on a processor on which NumPy does not use vectorised sorting. To repeat them exactly, set this variable before starting Python and use the versions of `requirements.lock`:
+
+```sh
+export NPY_DISABLE_CPU_FEATURES="AVX2,FMA3,AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL"
+```
+
 Every script explains its options with `--help`. In the scripts `Frozen` is the frozen tree and `Refit` the cumulative refit; the partitions of random arrival are called `IID` and those of the drift scenario `PC1`. A complete sequence of updates takes about 40 s of processor time, the whole stream experiment about 200 processor hours. EMTTree+RX is an earlier program of the authors and is not part of this repository; only its results in the comparison are included.
 
 ## Licence
