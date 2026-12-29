@@ -1,0 +1,9 @@
+{
+ "iermt": {
+  "alpha_size": 0.02,
+  "max_generations": 5,
+  "min_generations": 1,
+  "patience": null,
+  "population": 12
+ }
+}

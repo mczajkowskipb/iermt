@@ -1,0 +1,12 @@
+{
+ "description": "The six scenarios of the article and the seed that fixes the draw of the eight orders for scenarios with four cohorts.",
+ "scenarios": [
+  "BRCA_ER",
+  "CRC_TvN",
+  "LIVER_TvN",
+  "PROSTATE_TvN",
+  "LUNG_TvN",
+  "LUNG_AC_vs_SCC"
+ ],
+ "order_draw_seed": 20261223
+}

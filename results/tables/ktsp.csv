@@ -1,0 +1,6 @@
+method,random,drift,cohorts
+KTSP_new_cv,71.14,68.07,86.6
+KTSP_all_cv,74.5,74.97,90.03
+KTSP_all_k9,76.42,75.87,90.73
+KTSP_all_k1,71.79,73.33,87.62
+L4,73.88,73.75,89.73

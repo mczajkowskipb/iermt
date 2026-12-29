@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iermt"
+version = "1.0.0"
+description = "Incremental evolutionary relational multi-test decision tree (iERMT)"
+authors = [{name = "Marcin Czajkowski", email = "m.czajkowski@pb.edu.pl"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0,<3", "scipy>=1.13", "scikit-learn>=1.6,<1.8", "numba>=0.61", "pandas>=2.2,<3", "joblib"]
+
+[project.optional-dependencies]
+benchmark = ["river==0.22.0"]
+test = ["pytest"]
+
+[project.scripts]
+iermt = "iermt.cli:main"
+
+[tool.setuptools]
+packages = ["iermt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

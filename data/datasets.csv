@@ -1,0 +1,109 @@
+dataset,domain,population,source,accession,type,platform,classes,n_classes,class_counts,features,samples,patients
+CUMIDA_BLADDER_GSE31189,bladder_cancer,GEO:GSE31189,GEO (CuMiDa version),GSE31189,Transcriptomics,GPL570,Bladder tumour vs normal,2,0:37;1:48,22880,85,85
+OPENML_45089_GLI,brain_cancer,OPENML:45089,OpenML,OPENML_45089_GLI,Transcriptomics,Affy_GLI85,Glioma subtype,2,0:26;1:59,22283,85,85
+RPPA_GBM_OS1YR,brain_cancer,TCGA:GBM,TCGA,TCGA-GBM,Proteomics (RPPA),TCGA_RPPA_Clean,Death within 1 year,2,0:94;1:70,258,164,164
+RPPA_LGG_GRADE,brain_cancer,TCGA:LGG,TCGA,TCGA-LGG,Proteomics (RPPA),TCGA_RPPA_Clean,Tumour grade,2,0:209;1:216,258,425,425
+RPPA_LGG_PFI3YR,brain_cancer,TCGA:LGG,TCGA,TCGA-LGG,Proteomics (RPPA),TCGA_RPPA_Clean,Progression within 3 years,2,0:92;1:120,258,212,212
+TCGA_GBM_OS1YR,brain_cancer,TCGA:GBM,TCGA,TCGA-GBM,Transcriptomics,HiSeq_RNASeqV2,Death within 1 year,2,0:73;1:59,20530,132,132
+TCGA_LGG,brain_cancer,TCGA:LGG,TCGA,TCGA-LGG,Transcriptomics,HiSeq_RNASeqV2,Tumour grade: G3 vs G2,2,0:249;1:265,20530,514,514
+TCGA_LGG_PFI3YR,brain_cancer,TCGA:LGG,TCGA,TCGA-LGG,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:111;1:158,20530,269,269
+CUMIDA_GSE59246,breast_cancer,GEO:GSE59246,GEO (CuMiDa version),GSE59246,Transcriptomics,GPL13607,Invasive vs in-situ carcinoma (reference class with three control arrays),2,0:45;1:50,62976,95,95
+GEO_GSE2034,breast_cancer,GEO:GSE2034,GEO,GSE2034,Transcriptomics,GPL96,Bone relapse,2,0:217;1:69,22283,286,286
+GEO_GSE20685,breast_cancer,GEO:GSE20685,GEO,GSE20685,Transcriptomics,GPL570,Metastasis during follow-up,2,0:244;1:83,54627,327,327
+GEO_GSE7390,breast_cancer,GEO:GSE7390,GEO,GSE7390,Transcriptomics,GPL96,ER+ vs ER-,2,0:64;1:134,22283,198,198
+GSE10797,breast_cancer,GEO:GSE10797,GEO,GSE10797,Transcriptomics,GPL571,Tumour epithelium vs stroma (paired),2,0:28;1:28,22277,56,28
+GSE10810,breast_cancer,GEO:GSE10810,GEO,GSE10810,Transcriptomics,GPL570,Breast tumour vs normal,2,0:27;1:31,11151,58,32
+GSE20194,breast_cancer,GEO:GSE20194,GEO,GSE20194,Transcriptomics,GPL96,Breast pCR vs RD,2,0:182;1:48,13237,230,230
+GSE21653,breast_cancer,GEO:GSE21653,GEO,GSE21653,Transcriptomics,GPL570,ER+ vs ER-,2,0:113;1:150,22880,263,263
+GSE41998,breast_cancer,GEO:GSE41998,GEO,GSE41998,Transcriptomics,GPL571,Breast pCR vs RD,2,0:184;1:69,13237,253,253
+GSE42568,breast_cancer,GEO:GSE42568,GEO,GSE42568,Transcriptomics,GPL570,Breast tumour vs normal,2,0:17;1:104,22880,121,121
+GSE57338,cardiovascular,GEO:GSE57338,GEO,GSE57338,Transcriptomics,GPL11532,Heart failure vs non-failing LV,2,0:136;1:177,20254,313,313
+GSE59867,cardiovascular,GEO:GSE59867,GEO,GSE59867,Transcriptomics,GPL6244,Post-MI D1 vs stable CAD PBMC,2,0:46;1:111,23307,157,157
+GSE66360,cardiovascular,GEO:GSE66360,GEO,GSE66360,Transcriptomics,GPL570,Acute MI vs control endothelial,2,0:50;1:49,22880,99,99
+RPPA_CESC_PFI3YR,cervical_cancer,TCGA:CESC,TCGA,TCGA-CESC,Proteomics (RPPA),TCGA_RPPA_Clean,Progression within 3 years,2,0:38;1:29,258,67,67
+TCGA_CESC,cervical_cancer,TCGA:CESC,TCGA,TCGA-CESC,Transcriptomics,HiSeq_RNASeqV2,Tumour grade: G3-G4 vs G1-G2,2,0:153;1:119,20530,272,272
+TCGA_CESC_PFI3YR,cervical_cancer,TCGA:CESC,TCGA,TCGA-CESC,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:82;1:67,20530,149,149
+CUMIDA_COLORECTAL_GSE44076,colorectal_cancer,GEO:GSE44076,GEO (CuMiDa version),GSE44076,Transcriptomics,GPL13667,CRC tumour vs normal,2,0:97;1:97,19468,194,98
+CUMIDA_COLORECTAL_GSE44861,colorectal_cancer,GEO:GSE44861,GEO (CuMiDa version),GSE44861,Transcriptomics,GPL3921,CRC tumour vs normal,2,0:53;1:52,13386,105,62
+CUMIDA_COLORECTAL_GSE8671,colorectal_cancer,GEO:GSE8671,GEO (CuMiDa version),GSE8671,Transcriptomics,GPL570,Colorectal adenoma vs normal,2,0:32;1:31,22880,63,25
+GSE39582,colorectal_cancer,GEO:GSE39582,GEO,GSE39582,Transcriptomics,GPL570,CRC dMMR vs pMMR,2,0:444;1:75,22880,519,519
+GSE50760,colorectal_cancer,GEO:GSE50760,GEO,GSE50760,Transcriptomics,,"Normal, primary tumour, liver metastasis",3,0:18;1:18;2:18,23503,54,18
+RPPA_COAD_PFI3YR,colorectal_cancer,TCGA:COAD,TCGA,TCGA-COAD,Proteomics (RPPA),TCGA_RPPA_Clean,Progression within 3 years,2,0:68;1:85,258,153,153
+TCGA_COAD,colorectal_cancer,TCGA:COAD,TCGA,TCGA-COAD,Transcriptomics,HiSeq_RNASeqV2,Tumour vs normal,2,0:41;1:449,20530,490,450
+TCGA_COAD_PFI3YR,colorectal_cancer,TCGA:COAD,TCGA,TCGA-COAD,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:87;1:111,20530,198,198
+TCGA_READ_PFI3YR,colorectal_cancer,TCGA:READ,TCGA,TCGA-READ,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:33;1:28,20530,61,61
+TCGA_PCPG_PFI3YR,endocrine_tumour,TCGA:PCPG,TCGA,TCGA-PCPG,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:50;1:17,20530,67,67
+RPPA_ESCA_HIST,gastro_oesophageal_cancer,TCGA:ESCA,TCGA,TCGA-ESCA,Proteomics (RPPA),TCGA_RPPA_Clean,Histological type,2,0:48;1:78,258,126,126
+RPPA_STAD_PFI3YR,gastro_oesophageal_cancer,TCGA:STAD,TCGA,TCGA-STAD,Proteomics (RPPA),TCGA_RPPA_Clean,Progression within 3 years,2,0:32;1:107,258,139,139
+TCGA_ESCA,gastro_oesophageal_cancer,TCGA:ESCA,TCGA,TCGA-ESCA,Transcriptomics,HiSeq_RNASeqV2,Tumour stage: III-IV vs I-II (confounded with histology),2,0:96;1:65,20530,161,161
+TCGA_ESCA_HISTOLOGY,gastro_oesophageal_cancer,TCGA:ESCA,TCGA,TCGA-ESCA,Transcriptomics,HiSeq_RNASeqV2,Histological type,2,0:89;1:95,20530,184,184
+TCGA_STAD,gastro_oesophageal_cancer,TCGA:STAD,TCGA,TCGA-STAD,Transcriptomics,HiSeq_RNASeqV2,Tumour grade: G3 vs G1-G2,2,0:160;1:246,20530,406,406
+TCGA_STAD_PFI3YR,gastro_oesophageal_cancer,TCGA:STAD,TCGA,TCGA-STAD,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:40;1:129,20530,169,169
+TCGA_TGCT_PFI3YR,germ_cell_cancer,TCGA:TGCT,TCGA,TCGA-TGCT,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:55;1:29,20530,84,84
+TCGA_LAML_OS1YR,haematologic_cancer,TCGA:LAML,TCGA,TCGA-LAML,Transcriptomics,HiSeq_RNASeqV2,Death within 1 year,2,0:77;1:66,20530,143,143
+CUMIDA_GSE59102,head_neck_cancer,GEO:GSE59102,GEO (CuMiDa version),GSE59102,Transcriptomics,GPL6480,Laryngeal tumour vs normal,2,0:13;1:29,34664,42,42
+CUMIDA_THROAT_GSE42743,head_neck_cancer,GEO:GSE42743,GEO (CuMiDa version),GSE42743,Transcriptomics,GPL570,Oral/throat OSCC vs normal mucosa,2,0:29;1:74,22880,103,103
+RPPA_HNSC_PFI3YR,head_neck_cancer,TCGA:HNSC,TCGA,TCGA-HNSC,Proteomics (RPPA),TCGA_RPPA_Clean,Progression within 3 years,2,0:84;1:120,258,204,204
+TCGA_HNSC,head_neck_cancer,TCGA:HNSC,TCGA,TCGA-HNSC,Transcriptomics,HiSeq_RNASeqV2,Tumour vs normal,2,0:44;1:520,20530,564,521
+TCGA_HNSC_PFI3YR,head_neck_cancer,TCGA:HNSC,TCGA,TCGA-HNSC,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:131;1:174,20530,305,305
+MICRO_QIN2014,hepatic_nonmalignant,MLREPO:QIN2014,Microbiome Learning Repo,QIN2014,Microbiome,16S_Shotgun_CLR,Liver cirrhosis vs healthy,2,0:62;1:68,8483,130,130
+GSE13355,immune_inflammatory,GEO:GSE13355,GEO,GSE13355,Transcriptomics,GPL570,Psoriasis lesional vs healthy skin,2,0:64;1:58,22880,122,122
+GSE32537,immune_inflammatory,GEO:GSE32537,GEO,GSE32537,Transcriptomics,GPL6244,IPF/UIP vs control lung,2,0:50;1:119,9928,169,169
+GSE75214,immune_inflammatory,GEO:GSE75214,GEO,GSE75214,Transcriptomics,GPL6244,Active UC vs inactive/control colon,2,0:34;1:74,23307,108,108
+GSE93272,immune_inflammatory,GEO:GSE93272,GEO,GSE93272,Transcriptomics,GPL570,Rheumatoid arthritis vs healthy,2,0:30;1:30,22880,60,60
+METH_GSE42861,immune_inflammatory,GEO:GSE42861,GEO,GSE42861,Methylation,GPL13534_HM27kFixed,Rheumatoid arthritis vs healthy,2,0:335;1:354,25014,689,689
+GSE68310,infection_other,GEO:GSE68310,GEO,GSE68310,Transcriptomics,GPL10558,Acute respiratory viral D0 vs baseline,2,0:128;1:127,31391,255,133
+INF_GSE6269,infection_other,GEO:GSE6269,GEO,GSE6269,Transcriptomics,GPL96,Infection type,2,0:18;1:29,22283,47,47
+INF_GSE63990,infection_other,GEO:GSE63990,GEO,GSE63990,Transcriptomics,GPL571,Respiratory infection type,2,0:117;1:73,22277,190,190
+INF_GSE72809,infection_other,GEO:INF_GSE72809_72810,GEO,GSE72809,Transcriptomics,GPL10558,Infection type,2,0:97;1:94,47323,191,191
+INF_GSE72810,infection_other,GEO:INF_GSE72809_72810,GEO,GSE72810,Transcriptomics,GPL6947,Infection type,2,0:35;1:40,48803,75,75
+PROT_COVID_GSE157103,infection_other,GEO:GSE157103,GEO,GSE157103,Transcriptomics,GPL24676,Intensive care vs not (with and without COVID-19),2,0:60;1:66,19472,126,126
+RPPA_KIRC_PFI3YR,kidney_cancer,TCGA:KIRC,TCGA,TCGA-KIRC,Proteomics (RPPA),TCGA_RPPA_Clean,Progression within 3 years,2,0:215;1:112,258,327,327
+RPPA_KIRP_PFI3YR,kidney_cancer,TCGA:KIRP,TCGA,TCGA-KIRP,Proteomics (RPPA),TCGA_RPPA_Clean,Progression within 3 years,2,0:64;1:37,258,101,101
+TCGA_KICH_TVSN,kidney_cancer,TCGA:KICH,TCGA,TCGA-KICH,Transcriptomics,HiSeq_RNASeqV2,Tumour vs normal,2,0:25;1:66,20530,91,66
+TCGA_KIRC,kidney_cancer,TCGA:KIRC,TCGA,TCGA-KIRC,Transcriptomics,HiSeq_RNASeqV2,Tumour vs normal,2,0:72;1:533,20530,605,533
+TCGA_KIRC_PFI3YR,kidney_cancer,TCGA:KIRC,TCGA,TCGA-KIRC,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:254;1:122,20530,376,376
+TCGA_KIRP,kidney_cancer,TCGA:KIRP,TCGA,TCGA-KIRP,Transcriptomics,HiSeq_RNASeqV2,Tumour vs normal,2,0:32;1:290,20530,322,290
+TCGA_KIRP_PFI3YR,kidney_cancer,TCGA:KIRP,TCGA,TCGA-KIRP,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:87;1:47,20530,134,134
+CUMIDA_LIVER_GSE14520,liver_cancer,GEO:GSE14520,GEO (CuMiDa version),GSE14520,Transcriptomics,GPL3921,HCC tumour vs normal,2,0:176;1:181,13386,357,192
+CUMIDA_LIVER_GSE50579,liver_cancer,GEO:GSE50579,GEO (CuMiDa version),GSE50579,Transcriptomics,GPL14550,HCC tumour vs normal liver,2,0:12;1:64,36547,76,76
+CUMIDA_LIVER_GSE76427,liver_cancer,GEO:GSE76427,GEO (CuMiDa version),GSE76427,Transcriptomics,GPL10558,HCC tumour vs ANTT,2,0:50;1:115,31425,165,115
+RPPA_LIHC_PFI3YR,liver_cancer,TCGA:LIHC,TCGA,TCGA-LIHC,Proteomics (RPPA),TCGA_RPPA_Clean,Progression within 3 years,2,0:16;1:92,258,108,108
+TCGA_LIHC,liver_cancer,TCGA:LIHC,TCGA,TCGA-LIHC,Transcriptomics,HiSeq_RNASeqV2,Tumour vs normal,2,0:50;1:371,20530,421,371
+TCGA_LIHC_PFI3YR,liver_cancer,TCGA:LIHC,TCGA,TCGA-LIHC,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:51;1:166,20530,217,217
+CUMIDA_LUNG_GSE18842,lung_cancer,GEO:GSE18842,GEO (CuMiDa version),GSE18842,Transcriptomics,GPL570,NSCLC tumour vs normal,2,0:44;1:46,22880,90,46
+CUMIDA_LUNG_GSE19804,lung_cancer,GEO:GSE19804,GEO (CuMiDa version),GSE19804,Transcriptomics,GPL570,NSCLC tumour vs normal,2,0:58;1:56,22880,114,60
+CUMIDA_LUNG_GSE27262,lung_cancer,GEO:GSE27262,GEO (CuMiDa version),GSE27262,Transcriptomics,GPL570,NSCLC Stage I tumour vs normal,2,0:24;1:24,22880,48,25
+GSE10245,lung_cancer,GEO:GSE10245,GEO,GSE10245,Transcriptomics,GPL570,NSCLC AC vs SCC,2,0:18;1:40,22880,58,58
+GSE31210,lung_cancer,GEO:GSE31210,GEO,GSE31210,Transcriptomics,GPL570,Driver mutation of adenocarcinoma (3 classes),3,0:127;1:68;2:20,54675,215,215
+GSE50081,lung_cancer,GEO:GSE50081,GEO,GSE50081,Transcriptomics,GPL570,NSCLC AC vs SCC,2,0:42;1:127,22880,169,169
+OPENML_45100_SMK,lung_cancer,OPENML:45100,OpenML,OPENML_45100_SMK,Transcriptomics,GPL96_airway_epithelium,Smokers with vs without lung cancer,2,0:97;1:90,19993,187,187
+P2_GSE87340_TvN,lung_cancer,GEO:GSE87340,GEO,GSE87340,Transcriptomics,GPL11154,Tumour vs normal (paired),2,0:27;1:27,400,54,27
+TCGA_MESO_OS1YR,mesothelioma,TCGA:MESO,TCGA,TCGA-MESO,Transcriptomics,HiSeq_RNASeqV2,Death within 1 year,2,0:56;1:27,20530,83,83
+MICRO_KARLSSON_T2D,metabolic_endocrine,MLREPO:KARLSSON_T2D,Microbiome Learning Repo,KARLSSON_T2D,Microbiome,16S_Shotgun_CLR,Type 2 diabetes vs normal glucose tolerance,2,0:43;1:53,12845,96,96
+GSE53740,neuro_psychiatric,GEO:GSE53740,GEO,GSE53740,Methylation,GPL13534,Neurodegenerative diagnosis (3 classes),3,0:193;1:121;2:43,485577,357,357
+GSE98793,neuro_psychiatric,GEO:GSE98793,GEO,GSE98793,Transcriptomics,GPL570,Major depressive disorder vs control,2,0:64;1:128,22880,192,192
+METAB_MTBLS161,neuro_psychiatric,MTBLS_MW:MTBLS161,MetaboLights,MTBLS161,Metabolomics,NMR/LC-MS,ME/CFS vs healthy,2,0:34;1:25,29,59,59
+METAB_MTBLS404,non_disease_classification,MTBLS_MW:MTBLS404,MetaboLights,MTBLS404,Metabolomics,LC-MS,Sex,2,0:101;1:83,220,184,184
+METAB_MTBLS90,non_disease_classification,MTBLS_MW:MTBLS90,MetaboLights,MTBLS90,Metabolomics,LC-MS,Sex,2,0:485;1:483,238,968,968
+OPENML_45098_OVARIAN,ovarian_cancer,OPENML:45098,OpenML,OPENML_45098_OVARIAN,Proteomics (MS),SELDI_TOF_MS,Ovarian cancer vs control,2,0:91;1:162,15154,253,253
+RPPA_OV_OS3YR,ovarian_cancer,TCGA:OV,TCGA,TCGA-OV,Proteomics (RPPA),TCGA_RPPA_Clean,Death within 3 years,2,0:188;1:114,258,302,302
+TCGA_OV_OS3YR,ovarian_cancer,TCGA:OV,TCGA,TCGA-OV,Transcriptomics,HiSeq_RNASeqV2,Death within 3 years,2,0:128;1:96,20530,224,224
+TCGA_OV_PFI3YR,ovarian_cancer,TCGA:OV,TCGA,TCGA-OV,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:46;1:187,20530,233,233
+PROT_ARCENE,pan_cancer_mixed,UCI:ARCENE,UCI Machine Learning Repository,ARCENE,Proteomics (MS),MS,Cancer vs control,2,0:112;1:88,10000,200,200
+CUMIDA_PANCREATIC_GSE16515,pancreatic_cancer,GEO:GSE16515,GEO (CuMiDa version),GSE16515,Transcriptomics,GPL570,PDAC tumour vs normal,2,0:15;1:36,22880,51,36
+CUMIDA_PROSTATE_GSE46602,prostate_cancer,GEO:GSE46602,GEO (CuMiDa version),GSE46602,Transcriptomics,GPL570,Prostate tumour vs normal,2,0:14;1:35,22880,49,49
+TCGA_PRAD,prostate_cancer,TCGA:PRAD,TCGA,TCGA-PRAD,Transcriptomics,HiSeq_RNASeqV2,Tumour vs normal,2,0:52;1:497,20530,549,497
+TCGA_PRAD_PFI3YR,prostate_cancer,TCGA:PRAD,TCGA,TCGA-PRAD,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:171;1:72,20530,243,243
+GSE75010,reproductive_perinatal,GEO:GSE75010,GEO,GSE75010,Transcriptomics,GPL6244,Preeclampsia vs no preeclampsia,2,0:77;1:80,23281,157,157
+MICRO_RAVEL_BV,reproductive_perinatal,MLREPO:RAVEL_BV,Microbiome Learning Repo,RAVEL_BV,Microbiome,16S_Shotgun_CLR,Bacterial vaginosis,2,0:245;1:97,586,342,342
+GSE57065,sepsis,GEO:GSE57065,GEO,GSE57065,Transcriptomics,GPL570,Septic shock H0 vs healthy,2,0:25;1:28,22880,53,53
+GSE66099,sepsis,GEO:GSE66099,GEO,GSE66099,Transcriptomics,GPL570,Pediatric sepsis/shock vs SIRS/ctrl,2,0:77;1:199,22880,276,276
+GSE95233,sepsis,GEO:GSE95233,GEO,GSE95233,Transcriptomics,GPL570,Septic shock D01 vs healthy,2,0:22;1:51,22880,73,71
+TCGA_THYM_PFI3YR,thymic_tumour,TCGA:THYM,TCGA,TCGA-THYM,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:59;1:15,20530,74,74
+TCGA_THCA,thyroid_cancer,TCGA:THCA,TCGA,TCGA-THCA,Transcriptomics,HiSeq_RNASeqV2,Tumour vs normal,2,0:59;1:505,20530,564,505
+TCGA_THCA_PFI3YR,thyroid_cancer,TCGA:THCA,TCGA,TCGA-THCA,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:182;1:46,20530,228,228
+GSE19491,tuberculosis,GEO:GSE19491,GEO,GSE19491,Transcriptomics,GPL6947,Active TB vs healthy,2,0:117;1:61,25159,178,178
+GSE37250,tuberculosis,GEO:GSE37250,GEO,GSE37250,Transcriptomics,GPL10558,Active TB vs LTBI and other diseases,2,0:342;1:195,31426,537,537
+GSE42834,tuberculosis,GEO:GSE42834,GEO,GSE42834,Transcriptomics,GPL10558,Active TB vs healthy and other lung diseases,2,0:214;1:40,31426,254,254
+TCGA_UVM_PFI3YR,uveal_melanoma,TCGA:UVM,TCGA,TCGA-UVM,Transcriptomics,HiSeq_RNASeqV2,Progression within 3 years,2,0:21;1:22,20530,43,43

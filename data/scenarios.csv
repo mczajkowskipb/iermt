@@ -1,0 +1,7 @@
+scenario_id,domain,endpoint,cohorts,shared_genes
+CRC_TvN,colorectal_cancer,colorectal carcinoma tissue (y=1) vs matched/normal colon mucosa (y=0),GSE44076;GSE44861;TCGA_COAD,11569
+LUNG_TvN,lung_cancer,NSCLC tumour (y=1) vs paired non-tumour lung (y=0),GSE18842;GSE19804,17402
+BRCA_ER,breast_cancer,ER-positive (y=1) vs ER-negative (y=0) breast tumour,GSE7390;GSE21653;GSE42568;GSE41998,12262
+LIVER_TvN,liver_cancer,HCC tumour (y=1) vs non-tumour/normal liver (y=0),GSE14520;GSE76427;GSE62232;TCGA_LIHC,11342
+PROSTATE_TvN,prostate_cancer,prostate tumour (y=1) vs normal/donor prostate (y=0),GSE46602;GSE6919;TCGA_PRAD,8115
+LUNG_AC_vs_SCC,lung_cancer,NSCLC adenocarcinoma (y=1) vs squamous cell carcinoma (y=0),GSE10245;GSE50081,22880

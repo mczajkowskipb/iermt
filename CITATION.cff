@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article."
+title: "iERMT: incremental evolutionary relational multi-test decision tree"
+type: software
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/mczajkowskipb/iermt"
+authors:
+  - {family-names: Czajkowski, given-names: Marcin, affiliation: "Faculty of Computer Science, Bialystok University of Technology"}
+preferred-citation:
+  type: article
+  title: "Incremental Evolutionary Relational Multi-Test Decision Tree for Biomedical Data Classification"
+  authors:
+    - {family-names: Czajkowski, given-names: Marcin}
+    - {family-names: Jurczuk, given-names: Krzysztof}
+    - {family-names: Kretowski, given-names: Marek}
+  year: 2026
+  status: submitted
+keywords: [incremental learning, evolutionary algorithms, decision trees, relative expression analysis, experience replay, interpretable machine learning]
